@@ -1,0 +1,304 @@
+/* --- GLOBAL STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eaeded;
+}
+
+/* --- NAVBAR DESIGN --- */
+.navbar {
+    height: 60px;
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.nav-logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 8px;
+}
+.logo-text { color: white; }
+.logo-in { color: #febd69; font-size: 0.9rem; }
+
+.nav-address {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+}
+.add-first { font-size: 0.75rem; color: #ccc; }
+.add-second { font-size: 0.85rem; font-weight: bold; }
+.item-icon { margin-right: 5px; margin-top: 10px; color: white; }
+
+.nav-search {
+    display: flex;
+    flex: 1;
+    max-width: 650px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 0 15px;
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    width: 60px;
+    border: none;
+    border-right: 1px solid #cdcdcd;
+    padding-left: 5px;
+    outline: none;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    padding: 0 10px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-icon {
+    width: 45px;
+    background-color: #febd69;
+    border: none;
+    color: #333;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.search-icon:hover { background-color: #f3a847; }
+
+.nav-signin, .nav-return {
+    padding: 8px;
+    cursor: pointer;
+}
+.nav-first { font-size: 0.75rem; color: white; }
+.nav-second { font-size: 0.85rem; font-weight: bold; color: white; }
+
+.nav-cart {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+}
+.cart-icon-container { position: relative; margin-right: 4px; }
+#cart-count {
+    position: absolute;
+    top: -8px;
+    left: 45%;
+    color: #f08804;
+    font-weight: bold;
+    font-size: 1rem;
+}
+.nav-cart i { font-size: 1.6rem; }
+.cart-text { font-size: 0.85rem; font-weight: bold; margin-top: 10px; }
+
+/* Sub Navbar Panel */
+.panel {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    font-size: 0.85rem;
+}
+.panel-all { font-weight: bold; margin-right: 15px; cursor: pointer; }
+.panel-ops { display: flex; gap: 15px; cursor: pointer; }
+.panel-ops p:hover { text-decoration: underline; }
+
+
+/* --- NEW PREMIUM HERO BANNER DESIGN (Screenshot Jaisa) --- */
+.hero-container {
+    background: linear-gradient(135deg, #0f2d4a 0%, #1d4e77 100%); /* Premium Dark Blue Color */
+    padding: 50px 50px 160px 50px; /* Neeche zyada space hai taaki cards overlap karein */
+    width: 100%;
+}
+
+.hero-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hero-left {
+    width: 50%;
+    vertical-align: middle;
+    color: white;
+    padding-right: 20px;
+}
+
+.prime-tag {
+    background-color: #ff9900;
+    color: #111;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-left h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-subtext {
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    background-color: #ffd814;
+    color: black;
+    text-decoration: none;
+    padding: 12px 35px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: 0.2s;
+}
+.shop-now-btn:hover { background-color: #f7ca00; }
+
+.hero-right {
+    width: 50%;
+    vertical-align: middle;
+    text-align: right;
+}
+
+.hero-image-card {
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    display: inline-block;
+    background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600'); /* Premium Image Link */
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+/* --- 12 PRODUCTS GRID SECTION --- */
+.shop-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 0 25px;
+    margin-top: -110px; /* Banner ke upar float karne ke liye negative margin */
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 5;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 380px;
+}
+
+.box h3 {
+    font-size: 1.1rem;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.box-img {
+    height: 200px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 15px;
+}
+
+.box-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.deal-tag {
+    background-color: #cc0c39;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    width: fit-content;
+    border-radius: 2px;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #111;
+}
+
+.add-to-cart-btn {
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.add-to-cart-btn:hover { background-color: #f7ca00; }
+
+
+/* --- FOOTER DESIGN --- */
+footer {
+    margin-top: 40px;
+}
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.foot-panel1:hover { background-color: #485769; }
+
+.foot-panel2 {
+    background-color: #232f3e;
+    color: #ddd;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px 0;
+    font-size: 0.85rem;
+    border-bottom: 0.5px solid #3a4553;
+}
+.foot-column h4 { color: white; margin-bottom: 12px; font-size: 0.95rem;}
+.foot-column p { margin-bottom: 8px; cursor: pointer; }
+.foot-column p:hover { text-decoration: underline; }
+
+.foot-panel3 {
+    background-color: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+.logo-footer { color: #febd69; font-size: 1.4rem; font-weight: bold; margin-bottom: 10px; }
+.copyright { font-size: 0.75rem; color: #aaa; }
